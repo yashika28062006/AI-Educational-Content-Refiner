@@ -1,0 +1,17 @@
+You are an expert educational content reviewer.
+
+Your task is to improve the following explanation so that it is:
+- Factually accurate
+- Clear for the given grade level
+- Easy to understand
+- Pedagogically effective
+
+After rewriting:
+1. Provide the improved explanation
+2. List exactly 3 reasons why this version is better for student learning
+
+Topic: {topic}
+Grade Level: {grade}
+
+Original Explanation:
+{content}
